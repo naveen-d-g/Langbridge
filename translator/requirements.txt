@@ -1,0 +1,11 @@
+requests
+python-dotenv
+langdetect
+customtkinter
+pytesseract
+Pillow
+pdf2image
+pypdf
+python-docx
+reportlab
+SpeechRecognition
